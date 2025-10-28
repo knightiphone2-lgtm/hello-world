@@ -1,0 +1,1 @@
+Hi, my name is Andrew. I’m really into football — I love watching games and keeping up with different teams and players. I also enjoy doing PrizePicks parlays; it makes following sports even more exciting. Outside of that, I’m a big fan of video games. Whether it’s playing competitively or just relaxing with friends online, gaming is one of my favorite ways to unwind.
